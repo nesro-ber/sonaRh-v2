@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "LXFBoG22I5rxzQh0HldjF"
+uri = "file://.local/state/replit/agent/progress_tracker.md"
+type = "text"
+title = "Dashboard sketches placed on canvas"

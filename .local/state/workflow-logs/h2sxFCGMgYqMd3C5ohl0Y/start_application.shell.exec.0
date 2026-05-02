@@ -1,0 +1,33 @@
+[1G[0K⠙[1G[0K
+> rest-express@1.0.0 dev
+> cross-env NODE_ENV=development tsx server/index.ts
+
+[1G[0K⠙[1G[0K1:19:28 PM [express] serving on port 5000
+1:19:36 PM [express] GET /api/requests 200 in 2ms :: [{"userId":1,"type":"leave","status":"submitted","description":"Congé annuel","reason":null,"id":1,"createdAt":"2026-04-29T13:19:27.285Z"},{"userId":1,"type":"document","status":"validated_manager","description":"Attestation de travail","reason":null,"id":2,"createdAt":"2026-04-29T13:19:27.285Z"}]
+1:33:55 PM [express] GET /api/requests 304 in 1ms :: [{"userId":1,"type":"leave","status":"submitted","description":"Congé annuel","reason":null,"id":1,"createdAt":"2026-04-29T13:19:27.285Z"},{"userId":1,"type":"document","status":"validated_manager","description":"Attestation de travail","reason":null,"id":2,"createdAt":"2026-04-29T13:19:27.285Z"}]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m1:57:56 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/faq.tsx, /src/pages/admin-requests.tsx, /src/pages/leaves.tsx, /src/pages/dashboard.tsx, /src/pages/calendar.tsx, /src/pages/recruitment.tsx, /src/pages/requests.tsx, /src/pages/missions.tsx, /src/pages/users.tsx, /src/pages/profile.tsx, /src/pages/documents.tsx, /src/components/layout/header.tsx, /src/index.css[22m
+1:59:17 PM [express] GET /api/requests 304 in 1ms :: [{"userId":1,"type":"leave","status":"submitted","description":"Congé annuel","reason":null,"id":1,"createdAt":"2026-04-29T13:19:27.285Z"},{"userId":1,"type":"document","status":"validated_manager","description":"Attestation de travail","reason":null,"id":2,"createdAt":"2026-04-29T13:19:27.285Z"}]
+2:05:35 PM [express] GET /api/recruitment-requests 200 in 0ms :: []

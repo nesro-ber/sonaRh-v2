@@ -1,0 +1,74 @@
+{
+    "month": "2026-07",
+    "employees": [
+        {
+            "employee_id": 2,
+            "name": "RH ze3im",
+            "events": [
+                {
+                    "type": "mission",
+                    "start": "2026-07-01",
+                    "end": "2026-07-05"
+                },
+                {
+                    "type": "conge",
+                    "start": "2026-07-01",
+                    "end": "2026-07-03"
+                },
+                {
+                    "type": "weekend",
+                    "start": "2026-07-03",
+                    "end": "2026-07-03"
+                },
+                {
+                    "type": "weekend",
+                    "start": "2026-07-04",
+                    "end": "2026-07-04"
+                },
+                {
+                    "type": "weekend",
+                    "start": "2026-07-10",
+                    "end": "2026-07-10"
+                },
+                {
+                    "type": "weekend",
+                    "start": "2026-07-11",
+                    "end": "2026-07-11"
+                },
+                {
+                    "type": "weekend",
+                    "start": "2026-07-17",
+                    "end": "2026-07-17"
+                },
+                {
+                    "type": "weekend",
+                    "start": "2026-07-18",
+                    "end": "2026-07-18"
+                },
+                {
+                    "type": "weekend",
+                    "start": "2026-07-24",
+                    "end": "2026-07-24"
+                },
+                {
+                    "type": "weekend",
+                    "start": "2026-07-25",
+                    "end": "2026-07-25"
+                },
+                {
+                    "type": "weekend",
+                    "start": "2026-07-31",
+                    "end": "2026-07-31"
+                }
+            ]
+        }
+    ],
+    "feries": [
+        {
+            "type": "ferie",
+            "start": "2026-07-05",
+            "end": "2026-07-05",
+            "title": "Indépendance"
+        }
+    ]
+}

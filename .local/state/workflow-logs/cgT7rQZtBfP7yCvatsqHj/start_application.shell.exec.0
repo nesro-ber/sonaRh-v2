@@ -1,0 +1,63 @@
+
+> rest-express@1.0.0 dev
+> cross-env NODE_ENV=development tsx server/index.ts
+
+[1G[0K2:59:46 PM [express] serving on port 5000
+[2m2:59:49 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32m✨ new dependencies optimized: [33mrecharts[32m[39m
+[2m2:59:49 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32m✨ optimized dependencies changed. reloading[39m
+3:00:27 PM [express] POST /api/login 200 in 6ms
+3:01:29 PM [express] GET /api/requests 200 in 2ms :: [{"userId":1,"type":"leave","status":"submitted","description":"Congé annuel","reason":null,"id":1,"createdAt":"2026-04-29T14:59:45.751Z"},{"userId":1,"type":"document","status":"validated_manager","description":"Attestation de travail","reason":null,"id":2,"createdAt":"2026-04-29T14:59:45.751Z"}]
+3:09:36 PM [express] GET /api/requests 304 in 1ms :: [{"userId":1,"type":"leave","status":"submitted","description":"Congé annuel","reason":null,"id":1,"createdAt":"2026-04-29T14:59:45.751Z"},{"userId":1,"type":"document","status":"validated_manager","description":"Attestation de travail","reason":null,"id":2,"createdAt":"2026-04-29T14:59:45.751Z"}]
+3:12:10 PM [express] GET /api/requests 200 in 1ms :: [{"userId":1,"type":"leave","status":"submitted","description":"Congé annuel","reason":null,"id":1,"createdAt":"2026-04-29T14:59:45.751Z"},{"userId":1,"type":"document","status":"validated_manager","description":"Attestation de travail","reason":null,"id":2,"createdAt":"2026-04-29T14:59:45.751Z"}]
+3:24:42 PM [express] GET /api/users 200 in 1ms :: [{"username":"agent1","password":"pwd","role":"agent","fullName":"Ahmed Benali","firstName":"Ahmed","lastName":"Benali","matricule":"AG001","email":"ahmed.benali@sonatrach.dz","hireDate":"2020-01-15","familialStatus":"married","bloodType":"O+","department":"IT","id":1},{"username":"manager1","password":"pwd","role":"manager","fullName":"Karim Responsable","department":"IT","id":2},{"username":"hr1","password":"pwd","role":"hr","fullName":"Nadia RH","department":"HR","id":3},{"username":"admin1","password":"pwd","role":"admin","fullName":"Admin System","department":"Administration","id":4}]
+3:24:42 PM [express] GET /api/missions 200 in 1ms :: [{"id":1,"userId":1,"title":"Visite site Hassi Messaoud","description":"Inspection des installations de forage.","status":"active","reportText":null,"createdAt":"2026-04-29T14:59:45.750Z"},{"id":2,"userId":1,"title":"Réunion avec Partenaires Internationaux","description":"Négociation des nouveaux contrats pour Q2 2026.","status":"active","reportText":null,"createdAt":"2026-04-29T14:59:45.750Z"},{"id":3,"userId":1,"title":"Audit Site Skikda","description":"Vérification de conformité des équipements de sécurité.","status":"completed","reportText":"Audit complété avec succès. Tous les équipements conformes aux normes internationales. Rapport détaillé en annexe.","createdAt":"2026-03-30T14:59:45.750Z"},{"id":4,"userId":1,"title":"Formation Équipe Maintenance","description":"Formation sur les nouveaux protocoles de maintenance.","status":"completed","reportText":"Formation dispensée à 15 participants. Tous les objectifs atteints.","createdAt":"2026-02-28T14:59:45.751Z"},{"id":5,"userId":1,"title":"Visite Client Alger","description":"Présentation des services et signature de contrat.","status":"completed","reportText":"Contrat signé avec succès. Client satisfait des propositions.","createdAt":"2026-01-29T14:59:45.751Z"}]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:32:49 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/dashboard.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:33:08 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/dashboard.tsx, /src/index.css[22m [33m(x2)[39m
+3:33:09 PM [express] GET /api/recruitment-requests 200 in 1ms :: []
+3:35:52 PM [express] GET /api/recruitment-requests 200 in 0ms :: []
